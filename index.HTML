@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>玩具大劫案 | TRPG 模组宣传页</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        title: ['Cinzel', 'serif'],
+                        body:['Nunito', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#151e2e',
+                            900: '#0f172a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #0f172a; color: #e2e8f0; overflow-x: hidden; }
+        .bg-magic-glow {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(120px);
+            z-index: 0;
+            pointer-events: none;
+        }
+        .glow-1 { top: -10%; left: -10%; width: 500px; height: 500px; background: rgba(245, 158, 11, 0.15); }
+        .glow-2 { bottom: 20%; right: -10%; width: 600px; height: 600px; background: rgba(139, 92, 246, 0.1); }
+        .glow-3 { top: 40%; left: 30%; width: 400px; height: 400px; background: rgba(56, 189, 248, 0.08); }
+        
+        .glass-panel {
+            background: rgba(30, 41, 59, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(245, 158, 11, 0.2);
+        }
+        
+        /* 隐藏滚动条但保留功能 */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #475569; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #fbbf24; }
+    </style>
+</head>
+<body class="font-body antialiased relative selection:bg-amber-500 selection:text-slate-900">
+
+    <!-- Ambient Magic Glows -->
+    <div class="bg-magic-glow glow-1"></div>
+    <div class="bg-magic-glow glow-2"></div>
+    <div class="bg-magic-glow glow-3"></div>
+
+    <!-- Hero Section -->
+    <header class="relative w-full min-h-screen flex items-center justify-center pt-20 pb-16 px-6 z-10">
+        <div class="absolute inset-0 z-0">
+            <!-- 首图视觉 -->
+            <img src="https://i.ibb.co/k2mD5XPB/image.png" 
+                 alt="玩具大劫案主视觉" 
+                 class="w-full h-full object-cover opacity-40 mix-blend-overlay">
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-900/30 via-slate-900/80 to-slate-900"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto text-center space-y-8 mt-10">
+            <h1 class="font-title text-6xl md:text-8xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-amber-600 drop-shadow-lg tracking-wider">
+                玩具大劫案
+            </h1>
+            
+            <div class="glass-panel p-8 md:p-12 rounded-2xl shadow-2xl text-left max-w-4xl mx-auto transform hover:-translate-y-1 transition duration-500">
+                <h2 class="font-title text-3xl text-amber-400 mb-6 flex items-center gap-3">
+                    <span class="w-8 h-1 bg-amber-400"></span> 简介
+                </h2>
+                <div class="space-y-6 text-lg text-slate-300 leading-relaxed">
+                    <p>
+                        在博德之门，总有人在搞鬼，而这次离我们有点太近了！一位腐败的银行家发现，神奇玩具店的神奇之处不仅仅在于里面的华丽作品。这位富有的贵族既贪婪又毫无原则，他在这个城市复杂得令人发指的法律中找到了一个漏洞，并利用这个漏洞夺取了玩具店的地契，威胁要把玩具制造商和他可爱的作品赶到大街上。面对这种应受谴责的行为，有生命的玩具们该怎么办呢？当然是闯进去把地契偷回来！
+                    </p>
+                    <p>
+                        在《玩具大劫案》中你将扮演四只独特人偶之一——它们有着强烈自我意识的活玩具。当你温柔的创造者忧心忡忡时，你和你的朋友们要制定一个危险的计划，用隐秘、诡计和运气拯救你们的家园和生计！
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Background & Story Section -->
+    <section class="relative z-10 py-20 px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="space-y-8">
+                <h2 class="font-title text-4xl text-amber-500 border-b border-amber-500/30 pb-4">
+                    背景
+                </h2>
+                <div class="space-y-6 text-slate-300 text-lg leading-relaxed">
+                    <p>
+                        在这些舒适安逸的街区中，最离奇有趣的地方当属一个在本地相当出名的玩具店，名叫奇妙玩具箱，店主是玩具匠瑞德·梅洛。这里有个神奇的秘密：店铺建在一处狂野魔法的源泉的上方，它无意中渗入地下的工坊，使得瑞德·梅洛的玩具活化成为了人偶！
+                    </p>
+                    <p>
+                        瑞德·梅洛知道自己的造物有时会活化，但他并不完全理解原因。大部分人偶会前往更广袤的世界过上完整的生活，但有些选择留在奇妙玩具箱成为长期居民。瑞德·梅洛很愿意与这些被他视为孩子的造物共享住处。作为回报，人偶们负责打扫、跑腿、甚至在夜里看守店铺。
+                    </p>
+                    <p>
+                        不久前，堕落的银行家、半吊子魔鬼崇拜者弗拉格利默斯·弗伦男爵发现了奇妙玩具箱的秘密。这个贪婪的人想把这份力量据为己有，于是他利用当地的产权法的漏洞，对玩具店所处的土地宣称所有权。为表蔑视，弗伦男爵亲自向瑞德·梅洛下达了驱逐令，向玩具匠出示了地契，作为自己合法地位的证明。他完全没有意识到几个忠于瑞德·梅洛的人偶目击了此事，开始制定计划夺回地契，阻止奇妙玩具箱彻底关门的命运！
+                    </p>
+                </div>
+            </div>
+            <div class="relative group">
+                <div class="absolute -inset-1 bg-gradient-to-r from-amber-400 to-orange-600 rounded-xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+                <!-- 替换为指定的奇妙玩具箱图片 -->
+                <img src="https://i.ibb.co/k2mD5XPB/image.png" 
+                     alt="奇妙玩具箱的内部景象：地底深处狂野魔法源泉向上散发着点点星光，古色古香的木制工坊内摆满未完成的木偶、发条装置和发光的小机械工具" 
+                     class="relative rounded-xl shadow-2xl w-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 0 & Character Creation -->
+    <section class="relative z-10 py-20 bg-slate-850/80 border-y border-slate-800">
+        <div class="max-w-5xl mx-auto px-6 space-y-16">
+            
+            <div class="text-center">
+                <h2 class="font-title text-3xl md:text-5xl text-amber-400 mb-6 tracking-widest">第零回</h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto bg-slate-800/50 p-6 rounded-lg border border-slate-700">
+                    在本场冒险中，所有的玩家均扮演着玩具匠瑞德·梅洛的手工制造的活化玩具，本冒险适合3-5名 1 级角色。
+                </p>
+            </div>
+
+            <div class="space-y-8">
+                <h2 class="font-title text-4xl text-amber-500 flex items-center gap-4">
+                    <svg class="w-8 h-8 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>
+                    创建角色
+                </h2>
+                <div class="glass-panel p-8 rounded-2xl">
+                    <p class="text-slate-300 mb-6 text-lg">当你试图创建角色卡或是修改预设卡以更符合你需求时，我们有以下非强制性建议：</p>
+                    <div class="space-y-6 text-slate-300 leading-relaxed">
+                        <p class="pl-4 border-l-2 border-amber-500">
+                            <span class="font-bold text-amber-300">种族。</span>建议使用规则书混合种族的规则，通过获取械灵的第一个种族能力定制设计与其它种族进行拼凑混合出符合你需求的玩具。定制设计与其相关经历应当体现玩具自身的特点。如有更好的混搭选择，也考虑将风味包装成更符合其玩具特征的描述。
+                        </p>
+                        <p class="pl-4 border-l-2 border-amber-500">
+                            <span class="font-bold text-amber-300">经历。</span>建议以一条经历凸显玩具特点，第二条经历凸显玩具性格的方式创建角色。在之后的冒险中，当玩家意识到自己的玩具特点符合当下行动时，积极响应！而对于那些并非自己玩具擅长的行动，去寻找符合你玩具性格的方式进行行动，也可启用获得性格经历的加值！
+                        </p>
+                        <p class="pl-4 border-l-2 border-amber-500">
+                            <span class="font-bold text-amber-300">社群。</span>根据玩具自身的背景设定（见下文）选择一张社群卡。一个以为自己来自王国的骑士也许是结社之民；一个认为来自地下的义贼玩偶也是地下之民也可以是法外之民。
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Custom Race & Community Traits -->
+    <section class="relative z-10 py-20 px-6">
+        <div class="max-w-7xl mx-auto space-y-12">
+            <div class="text-center max-w-4xl mx-auto space-y-4">
+                <h2 class="font-title text-4xl md:text-5xl text-amber-400 drop-shadow-md">
+                    自定义种族与社群
+                </h2>
+                <p class="text-slate-500 text-sm italic">
+                    （译者注：该部分是替换核心规则中的“选择种族&社群”部分，基本都是原版的换皮）
+                </p>
+                <p class="text-slate-300 text-lg">
+                    从以下特性中选取三项，以帮助你展现一些关于自己的有趣特征。如果另一名玩家选择了相同的“奇异事实”，尝试将其融入你们之间的关联之中，或改选其他选项。
+                </p>
+            </div>
+
+            <!-- Traits Grid (Masonry effect using CSS Columns) -->
+            <div class="columns-1 md:columns-2 lg:columns-3 xl:columns-4 gap-6 space-y-6">
+                <!-- Trait Items -->
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">杂技能手 Acrobatic Expert：</span>当你进行一次敏捷掷骰时，你可以花费 2 点希望来重掷你的希望骰。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">随机应变 Adaptability：</span>当你在运用某个经历进行的掷骰失败时，你可以标记 1 压力点进行重掷。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">两栖 Amphibious：</span>你天生能够在水下呼吸和移动。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">元素喷吐 Elemental Spit：</span>选择一种元素。你可以对邻近范围内的一个或一群目标使用此喷吐，将其视为一种使用你的熟练值造成 d8 点魔法伤害的本能武器。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">危险感应 Danger Sense：</span>每次休息一次，标记 1 压力点，强制一个敌人重掷对你或你邻近范围内的盟友的攻击。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">死亡回声 Death Echoes：</span>触摸一具最近死亡的尸体，你可以标记 1 压力点，从尸体中提取一个与你选择的特定情绪或感觉相关的记忆。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">恪守不渝 Dedicated：</span>记录三个你努力坚持的格言或价值。每次休息一次，当你描述你如何通过当前行动来体现这些原则之一时，你的希望骰改为 d20。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">坚韧 Endurance：</span>在创建角色时，获得一个额外的生命槽。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">轻巧步伐 Fancy Footwork：</span>你在敏捷掷骰中忽略劣势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">无畏 Fearless：</span>当你骰出恐惧结果时，你可以标记 2 压力点将其改为骰出希望结果。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">黄金精神 Heart of Gold：</span>当你掷出的希望骰结果为 1 时，你可以重掷此次掷骰。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">精力充沛 High Stamina：</span>角色创建时获得一个额外的压力槽。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">增强坚韧 Increased Fortitude：</span>花费 3 希望点，将受到的物理伤害减半。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">失眠者 Insomniac：</span>在休整时，你难以入睡，但可以选择一个额外的休整行动。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">踢击 Kick：</span>当你对近战范围内的目标攻击成功时，你可以标记 1 压力点借力将自己踢离目标，造成额外2d6点伤害，并将你自己或目标击退至邻近范围处。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">长腿 Longlegs：</span>你可以像使用正常移动一样跳跃到近距离范围内的任何地方，让你轻松跳过障碍物、跨越缝隙或攀爬障碍。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">走运混蛋 Lucky Bastard：</span>每场游戏一次，在你或一个近距离范围内的自愿盟友进行动作掷骰后，你可以花费 3 希望点重新掷二元骰。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">怪异面容 Monstrous Visage：</span>你在恐吓敌意生物的掷骰中具有优势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">灵活 Nimble：</span>在在创建角色时，闪避值获得永久 +1 加值。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">夜视 Night Vision：</span>当你处于微光或严重遮蔽的区域时，在隐匿、调查或感知该区域内细节的掷骰中具有优势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">灵能网络 Psychic Network：</span>进行一次本能掷骰（12），可与你的 队友进行心灵交流。成功时，你可以跨越任意时间与空间距离进行沟通。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">高人一等 Privileged：</span>你在与富人和权势者互动的检定上具有优势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">早有准备 Well-prepared：</span>每场游戏一次，你可以花费 1 希望点从中取出一件适用于当下情况的普通物品。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">快速反应 Quick Reactions：</span>标记 1 压力点，在反应掷骰上获得优势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">延展 Reach：</span>将任何近战范围的武器、能力、法术或其他特性视为具有邻近范围。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">伸缩利爪 Retracting Claws：</span>进行一次敏捷掷骰来抓挠近战范围内的目标。成功时，目标暂时陷入脆弱状态。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">鳞片保护 Scales：</span>当你受到严重伤害时，你可以标记 1 压力点以少标记 1 生命点。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">恶贯满盈 Scoundrel:</span> 你在与罪犯谈判、侦测谎言或寻找安全藏身之处的掷骰中具有优势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">潜行 Sneaky：</span>你的移动天然无声。在试图不被察觉的移动掷骰中具有优势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">脚踏实地 Steady:</span> 你在穿越危险的悬崖峭壁、在恶劣环境中导航以及使用你的生存知识的掷骰上具有优势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">强壮 Sturdy:</span> 当你剩余 1 生命点时，以你为目标的攻击掷骰具有劣势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">厚实皮肤 Thick Skin:</span> 当你受到轻度伤害时，你可以标记 2 压力点代替标记 1 生命点。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">百折不挠 Unshakable:</span> 当你本应标记 1 压力点时，掷一个 d6。结果为6 时，则无需标记。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">壁行者 Wall Walker：</span>你可以在墙面上行走。你在沿墙壁或天花板移动的敏捷掷骰上具有优势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">博览群书 Well-Read:</span> 你在关于重要人物或地点的历史、文化和政治的掷骰中具有优势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">翅膀 Wings:</span> 你可以飞行。飞行时，在敌人对你进行攻击之后，你可以标记 1 压力点在该攻击中闪避获得 +2 加值。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">劳逸结合 Work/Life Balance：</span>当你进行短休时，你可以选择一个长休的休整行动代替短休的休整行动。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">石肤 Stoneskin：</span>你在护甲值和伤害阈值上获得+1加值。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">坚定难移 Immoveable：</span>当你的脚接触地面时，你不能被在违背你意愿的情况下被抬起或移动。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">生命之泉 Lifespring：</span>每次休息一次，当你能接触到少量水时，你可以标记 2 压力点来治疗自己或一名盟友1生命点。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">防火 Fireproof：</span>你免疫来自魔法或普通火焰的伤害。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">附火 lgnition：</span>标记 1 压力点，用火焰包裹你的主武器直到场景结束。当处于燃烧中时，它会发出明亮光照，并赋予对近战范围内的目标进行的伤害掷骰1d6加值。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">狂风之力 Gale Force：</span>标记1压力点以召唤一道风，能将你或一名盟友携带至多极远距离。此外，你总是可以控制自身的下落速度。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">风暴之眼 Eye ofthe Storm：</span>花费 2 希望点以赋予你或一名盟友的闪避+1加值，直到你下次受到严重伤害，或你再次使用风暴之眼。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">空壳灵光 Hollowed Aura：</span>每次休息一次，当近距离范围内一名盟友掷骰出恐惧结果，你可以将其改为希望结果。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">威严 Majesty：</span>你在用于命令或说服的掷骰上具有优势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">灵巧手指Nimble Fingers：</span>当你进行灵巧掷骰时，你可以花费 2 希望点来重掷你的希望骰。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">真实视野 True Sight：</span>你在识破幻术的掷骰上具有优势。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">身若绿洲 Oasis：</span>在短休期间，你或一名盟友可以重掷一次用于休整行动的骰子。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">无拘无束 Unbound：</span>每场游戏一次，当你进行一次掷出恐惧结果的行动时，你可以将其改为掷出希望结果。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">吃苦耐劳 Hardy：</span>每次休息一次，你可以帮助一名盟友穿越困难地形而不花费希望点。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">团结紧密 Close-Knit：</span>每次长休一次，你可以花费任意数量希望点来给予一名盟友相同数量的希望点。</p>
+                </div>
+                <div class="break-inside-avoid bg-slate-800/40 p-5 rounded-xl border border-slate-700 hover:border-amber-400/50 hover:bg-slate-800 transition-all shadow-sm">
+                    <p class="text-slate-300 text-sm leading-relaxed"><span class="text-amber-300 font-bold block mb-1">勇敢面对 Brave Face：</span>每场游戏一次，当一次攻击会使你标记 1 压力点，你可以改为花费 1 希望点。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- More Classes Showcase Banner -->
+    <section class="relative z-10 py-16 bg-gradient-to-b from-slate-900 via-amber-900/10 to-slate-900 border-y border-amber-500/10">
+        <div class="max-w-6xl mx-auto px-6">
+            
+            <div class="text-center space-y-2 mb-12">
+                <h3 class="font-title text-4xl text-amber-500">更多职业</h3>
+                </p>
+            </div>
+
+            <!-- New Classes Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                
+                <!-- Class: Assassin -->
+                <div class="group relative rounded-2xl overflow-hidden border border-slate-700 hover:border-amber-400 transition-all duration-300 shadow-lg hover:shadow-amber-500/20 bg-slate-800">
+                    <a href="https://my.feishu.cn/wiki/CPOXwcZuOiO0trk9sVMcPy9Lnzb" target="_blank" class="block">
+                        <div class="aspect-[3/4] overflow-hidden relative">
+                            <img src="https://i.ibb.co/4w9tGF1Q/image-2.webp" alt="刺客 Assassin" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700">
+                            <!-- Overlay Gradient -->
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent opacity-90"></div>
+                        </div>
+                        <div class="absolute bottom-0 left-0 p-6 w-full transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <h4 class="font-title text-3xl font-bold text-amber-400 drop-shadow-md">刺客 Assassin</h4>
+                            <span class="inline-flex items-center gap-2 mt-3 text-sm font-semibold text-slate-300 group-hover:text-amber-300 transition-colors">
+                                查看详情 
+                                <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Class: Witch -->
+                <div class="group relative rounded-2xl overflow-hidden border border-slate-700 hover:border-amber-400 transition-all duration-300 shadow-lg hover:shadow-amber-500/20 bg-slate-800">
+                    <a href="https://my.feishu.cn/wiki/RUt1wZKpriM9t6kOILLcXiE1nGb" target="_blank" class="block">
+                        <div class="aspect-[3/4] overflow-hidden relative">
+                            <img src="https://i.ibb.co/YKfNLQD/image-3.webp" alt="女巫 Witch" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent opacity-90"></div>
+                        </div>
+                        <div class="absolute bottom-0 left-0 p-6 w-full transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <h4 class="font-title text-3xl font-bold text-amber-400 drop-shadow-md">女巫 Witch</h4>
+                            <span class="inline-flex items-center gap-2 mt-3 text-sm font-semibold text-slate-300 group-hover:text-amber-300 transition-colors">
+                                查看详情 
+                                <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Class: Brawler -->
+                <div class="group relative rounded-2xl overflow-hidden border border-slate-700 hover:border-amber-400 transition-all duration-300 shadow-lg hover:shadow-amber-500/20 bg-slate-800">
+                    <a href="https://my.feishu.cn/wiki/TvE3wQoC7iPeiDkIMYbcDAxdn3x" target="_blank" class="block">
+                        <div class="aspect-[3/4] overflow-hidden relative">
+                            <img src="https://i.ibb.co/23s6gnY7/image-4.webp" alt="格斗家 Brawler" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent opacity-90"></div>
+                        </div>
+                        <div class="absolute bottom-0 left-0 p-6 w-full transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <h4 class="font-title text-3xl font-bold text-amber-400 drop-shadow-md">格斗家 Brawler</h4>
+                            <span class="inline-flex items-center gap-2 mt-3 text-sm font-semibold text-slate-300 group-hover:text-amber-300 transition-colors">
+                                查看详情 
+                                <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </span>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Background Questions & Action CTA -->
+    <section class="relative z-10 py-24 px-6">
+        <div class="max-w-4xl mx-auto space-y-12">
+            
+            <div class="space-y-6">
+                <h2 class="font-title text-4xl text-amber-400 flex items-center gap-3">
+                    <span class="w-2 h-8 bg-amber-400 rounded"></span> 背景问题
+                </h2>
+                <p class="text-lg text-slate-300">
+                    通过以下问题去构建出玩具对这个世界与对玩具匠瑞德·梅洛的认知，快速建立冒险驱动力：
+                </p>
+            </div>
+
+            <div class="bg-slate-800/60 p-8 rounded-2xl border-l-4 border-amber-500 shadow-xl space-y-6">
+                <p class="text-slate-200 text-lg leading-relaxed">
+                    •为了贩卖玩具，玩具匠瑞德·梅洛为你们都编写了一些背景故事，你的背景故事是什么？来自糖果位面的法师？会在孩子枕下用糖果换走乳牙的仙子？还是来自地狱但只咬大坏蛋的地狱犬？
+                </p>
+                <p class="text-slate-200 text-lg leading-relaxed">
+                    •在你的故事里，玩具匠瑞德·梅洛扮演着什么样的重要角色？指引你拔出石中剑的智者？父亲？国王？
+                </p>
+                <p class="text-slate-200 text-lg leading-relaxed">
+                    •你们需要夺回属于玩具匠瑞德·梅洛的地契，这个地契在你的故事里是什么东西？绝密的法术之卷？稳定王国根基的契约？还是维持着位面平衡的核心之书？
+                </p>
+            </div>
+
+            <p class="text-slate-300 text-lg italic bg-slate-900 py-4 px-6 rounded-lg border border-slate-700">
+                主持人和玩家可以一同创作出更多问题予以答案丰富角色，但切记前提——必须突出玩具匠瑞德·梅洛的重要性，与弗伦男爵被阻止的必要性。
+            </p>
+
+            <div class="mt-16 bg-gradient-to-br from-amber-500/10 to-red-500/10 p-8 md:p-10 rounded-3xl border border-amber-500/30 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-amber-500/20 rounded-full blur-3xl -mr-10 -mt-10"></div>
+                <p class="relative z-10 text-xl text-amber-50 leading-loose font-semibold text-center drop-shadow">
+                    在正式开始前确保玩具们已经相识并达成一致，甚至可以进行一场简单的小计划。在模组预设的潜入计划里，你们用安排了一大箱“手工制作商品”以瑞德·梅洛的礼物的名义寄送给男爵弗伦。男爵从不拒绝免费的礼物，在收下这些“礼品”后将他们放到了储藏室——这也是玩家冒险开始的地方。
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative z-10 py-8 border-t border-slate-800 text-center">
+        <p class="text-slate-600 font-title text-sm tracking-widest">
+            《玩具大劫案》 - 准备好进入男爵的储藏室了吗？
+        </p>
+    </footer>
+
+</body>
+</html>
